@@ -1,5 +1,5 @@
 #### Modelo Conceptual
-* Modelo Conceptual Juan Reyes
+* [Modelo Conceptual Juan Reyes](Modelo-Conceptual-Juan-Reyes)
 * Modelo Conceptual Oscar Sanchez
 * Modelo Conceptual Unificado
 --------------------
